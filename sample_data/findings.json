@@ -1,0 +1,7 @@
+[
+  {"id":"F-001","asset":"payments-api (prod, internet-facing)","cve":"CVE-2021-44228","title":"Apache Log4j2 remote code execution (Log4Shell)","cvss":10.0,"kev":true,"internet_facing":true,"package":"log4j-core 2.14.1"},
+  {"id":"F-002","asset":"web-frontend (prod, internet-facing)","cve":"CVE-2023-4863","title":"libwebp heap buffer overflow","cvss":8.8,"kev":true,"internet_facing":true,"package":"libwebp 1.2.4"},
+  {"id":"F-003","asset":"billing-service (prod, internal)","cve":"CVE-2022-22965","title":"Spring Framework RCE (Spring4Shell)","cvss":9.8,"kev":true,"internet_facing":false,"package":"spring-beans 5.3.17"},
+  {"id":"F-004","asset":"admin-portal (staging, internal)","cve":"CVE-2020-8203","title":"lodash prototype pollution","cvss":7.4,"kev":false,"internet_facing":false,"package":"lodash 4.17.15"},
+  {"id":"F-005","asset":"reports-job (dev, internal)","cve":"CVE-2022-25883","title":"semver regular expression denial of service","cvss":5.3,"kev":false,"internet_facing":false,"package":"semver 7.3.7"}
+]
